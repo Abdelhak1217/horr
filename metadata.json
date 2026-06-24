@@ -1,0 +1,8 @@
+{
+  "name": "Horr Freelance Marketplace",
+  "description": "A premium freelance services marketplace with a purple gradient theme, featuring high-end talent discovery and AI-powered project matching.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
